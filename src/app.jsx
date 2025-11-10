@@ -2,6 +2,8 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import NavBar from "./components/NavBar";
 import ItemListContainer from "./containers/ItemListContainer";
 import ItemDetailContainer from "./containers/ItemDetailContainer";
+import React from "react";
+import ReactDOM from "react-dom/client";
 
 function App() {
   return (
@@ -18,3 +20,10 @@ function App() {
 }
 
 export default App;
+ReactDOM.createRoot(document.getElementById('root')).render(
+  <React.StrictMode>
+    <BrowserRouter basename="/NavegaLasRutas-Gilabert">
+      <App.jsx />
+    </BrowserRouter>
+  </React.StrictMode>
+)
